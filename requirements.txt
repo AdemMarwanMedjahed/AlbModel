@@ -1,0 +1,14 @@
+torch
+torchvision
+opencv-python
+mss
+numpy
+pandas
+pyautogui
+keyboard
+matplotlib
+seaborn
+tqdm
+PyYAML
+requests
+scipy

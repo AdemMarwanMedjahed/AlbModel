@@ -1,0 +1,10 @@
+path: ./dataset
+train: images/train
+val: images/val
+
+nc: 4
+names:
+  0: wood
+  1: ore
+  2: fiber
+  3: stone
