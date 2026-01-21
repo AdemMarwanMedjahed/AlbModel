@@ -1,0 +1,16 @@
+{
+  "monitor": {
+    "top": 100,
+    "left": 100,
+    "width": 800,
+    "height": 600
+  },
+  "confidence_threshold": 0.45,
+  "click_cooldown_s": 0.5,
+  "duplicate_click_radius": 12,
+  "target_strategy": "highest_confidence",
+  "display": true,
+  "max_fps": 30,
+  "allowed_classes": ["wood", "ore", "fiber", "stone"],
+  "weights_path": "weights/best.pt"
+}
