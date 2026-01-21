@@ -28,6 +28,31 @@ python -m venv .venv
 pip install -r requirements.txt
 ```
 
+## Guide pas à pas (entraîner + tester)
+1) **Préparer le dataset**
+   - Placez vos images dans `dataset/images/train` et `dataset/images/val`.
+   - Placez les labels YOLO correspondants dans `dataset/labels/train` et `dataset/labels/val`.
+   - Vérifiez que vos classes correspondent à `albion.yaml`.
+
+2) **Lancer l'entraînement**
+   ```bash
+   python train.py --img 640 --batch 16 --epochs 80 --data albion.yaml --weights yolov5s.pt
+   ```
+   - À la fin, récupérez le modèle dans `runs/train/exp/weights/best.pt`.
+   - Copiez-le dans `weights/best.pt`.
+
+3) **Configurer la zone de scan**
+   - Ouvrez `config.json` et ajustez `monitor` (top/left/width/height) selon votre écran.
+   - Ajustez `confidence_threshold`, `target_strategy` et `allowed_classes` si nécessaire.
+
+4) **Tester le bot**
+   ```bash
+   python scripts/run_bot.py
+   ```
+   - **F8** pour activer/désactiver.
+   - **q** pour quitter.
+   - La fenêtre **Albion Resource Scanner** affiche les détections et les FPS si `display=true`.
+
 ## Configuration
 Le fichier `config.json` contrôle la zone de capture et la stratégie de ciblage.
 
